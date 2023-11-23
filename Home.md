@@ -19,12 +19,12 @@ def Integral(f: Double => Double,a: Double, b: Double): Double = {
   res
 }
 
-1. El tipo de dato que devolverá la función integracion
+**1. El tipo de dato que devolverá la función _integracion_**
 f representa la funcion que se esta integrando, por eso recibe un double y devuelve otro double
-2. ¿Cuáles son los parámetros que recibe la función?
+**2. ¿Cuáles son los parámetros que recibe la **función**?**
 a y b  que representan los limites
-2. Aproxima el valor de las siguientes integrales definidas usando la función
-integracion creada en el paso 1
+**2. Aproxima el valor de las siguientes integrales definidas usando la función**
+**integracion creada en el paso 1**
 
 ![image](https://github.com/CristinaFeijoo/ConsultaPRFR/assets/115591738/ea4a2866-30ad-4af9-9d02-da404789cf77)
 
